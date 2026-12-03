@@ -9,9 +9,9 @@ Sitio estático en HTML, CSS y JavaScript puro, con enfoque mobile first, para p
   index.html                                   /
   mantenimiento-red-contra-incendios.html      /mantenimiento-red-contra-incendios
   equipos-de-bombeo.html                       /equipos-de-bombeo
+  motobombas-agua-potable.html                 /motobombas-agua-potable
   equipos-para-piscinas.html                   /equipos-para-piscinas
   equipos-y-accesorios.html                    /equipos-y-accesorios
-  pilares-rci.html                             /pilares-rci
   contacto.html                                /contacto
   404.html  robots.txt  sitemap.xml  CNAME  .nojekyll
 /styles/main.css       estilos (colores y medidas en :root, al inicio del archivo)
@@ -21,7 +21,7 @@ Sitio estático en HTML, CSS y JavaScript puro, con enfoque mobile first, para p
 /videos/               videos (opcional)
 ```
 
-Los archivos `.html` se publican sin la extensión: `mantenimiento-red-contra-incendios.html` responde en `/mantenimiento-red-contra-incendios`, igual que en Wix. No cambie esos nombres de archivo.
+Los archivos `.html` se publican sin la extensión, conservando las rutas públicas indicadas. No cambie esos nombres de archivo sin definir antes el manejo de la URL anterior.
 
 ## Imágenes: dónde colocarlas
 

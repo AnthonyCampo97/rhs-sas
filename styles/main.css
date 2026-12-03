@@ -166,11 +166,6 @@ p { margin: 0 0 1em; }
 .sec-head h2::before { content: ""; display: block; width: 3rem; height: 0.4rem; background: var(--pipe); margin-bottom: 0.85rem; }
 .section--dark .lead, .section--dark p { color: #D3DDE4; }
 
-/* Pilares en la portada */
-.pillars { list-style: none; counter-reset: p; margin: 1.5rem 0; padding: 0; display: grid; gap: 0.5rem 1.5rem; }
-.pillars li { counter-increment: p; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 500; }
-.pillars li::before { content: counter(p) "."; display: inline-block; width: 1.8rem; color: var(--pipe); font: 700 1.15rem var(--font-head); }
-
 /* Servicios */
 .cards { display: grid; gap: 1.5rem; }
 .card { background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--pipe); border-radius: 4px; display: flex; flex-direction: column; }
@@ -238,10 +233,6 @@ p { margin: 0 0 1em; }
 .defs dt { font: 700 1.35rem/1.2 var(--font-head); margin-bottom: 0.2rem; }
 .defs dd { margin: 0; font-size: 0.97rem; color: var(--muted); }
 
-.pillar { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
-.pillar h2 { font-size: 1.7rem; margin-bottom: 0.5rem; }
-.pillar ul { margin: 0; padding-left: 1.2rem; }
-
 /* Formulario */
 .form { display: grid; gap: 1rem; }
 .field label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
@@ -282,7 +273,6 @@ p { margin: 0 0 1em; }
 @media (min-width: 40rem) {
   :root { --gutter: 1.75rem; }
   .gallery { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .pillars { grid-template-columns: 1fr 1fr; }
   .cards { grid-template-columns: 1fr 1fr; }
   .banner.slot { aspect-ratio: var(--ratio, 14/5); }
   .contact-data { grid-template-columns: 1fr 1fr; }
@@ -304,7 +294,6 @@ p { margin: 0 0 1em; }
   .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 3rem; padding: 4.5rem 0 4rem; }
   .section { padding: 5rem 0; }
   .cards { grid-template-columns: repeat(4, 1fr); }
-  .pillars { grid-template-columns: 1fr 1fr 1fr 1fr; }
   .split { grid-template-columns: 1.6fr 1fr; gap: 3rem; align-items: start; }
   .about-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
   .footer-grid { grid-template-columns: 1.4fr 1fr 1.2fr; }
