@@ -14,11 +14,12 @@ Objetivo: renovar el sitio para su reemplazo público conservando las URLs exist
 ### 1. Línea base: rutas, SEO y contenido — En curso
 
 - [x] Registrar cada URL pública actual y asociarla a su archivo HTML local.
-- [ ] Comparar título, descripción, canonical, encabezado H1 y contenido principal de cada página.
-- [ ] Revisar enlaces internos, anchors y sitemap; anotar cualquier ruta actual que no exista en la nueva versión.
-- [ ] Confirmar qué afirmaciones, cifras, nombres de clientes y referencias técnicas se mantienen.
+- [x] Conservar los slugs actuales y canonicals locales en el mismo dominio; las descripciones meta se podrán optimizar y no tienen que copiarse literalmente de Wix.
+- [ ] Terminar de cotejar títulos, H1 y contenido principal de todas las páginas con Wix.
+- [x] Revisar enlaces internos, anchors y sitemap; anotar cualquier ruta actual que no exista en la nueva versión.
+- [x] Confirmar cifras y referencias técnicas; conservar el bloque de clientes listo para añadir logos nuevos cuando RHS los comparta.
 
-**Criterio de cierre:** inventario revisado con el compañero; no quedan rutas importantes sin destino ni cambios SEO sin explicar.
+**Criterio de cierre:** rutas y canonicals locales preservan las URLs públicas que RHS decidió conservar; títulos y contenido revisados y hechos confirmados por RHS.
 
 #### Inventario inicial de rutas
 
@@ -37,6 +38,27 @@ Fuente: exportación de Search Console compartida por el usuario (`Tabla.csv`, c
 Se retiró la página obsoleta, sus enlaces, su sección de portada y su entrada del sitemap. La URL antigua no se conserva como contenido.
 
 Los archivos de servicio conservan el mismo slug sin extensión para GitHub Pages. `404.html` es una página de error, no una URL de contenido que se deba incluir en el sitemap.
+
+#### Comparación inicial de títulos, encabezados y contenido
+
+| Página | Contraste con la web pública / Search Console | Estado |
+|---|---|---|
+| Inicio | El título y el H1 locales coinciden con los títulos visibles en el resultado público. La portada local conserva los mensajes principales; la sección explicativa retirada quedó solamente en la versión que se reemplazará. | Coincide en elementos principales; revisar el ancla de Proyectos en el punto 3. |
+| Contacto | El título público/local es `CONTACTO | RHS SAS`; el H1 público es «CONTACTO» y el local «Contacto». El contenido y los datos de contacto corresponden. | Coincide; diferencia solo de mayúsculas. |
+| Mantenimiento | URL confirmada en Search Console. El lector web no permitió contrastar la página pública en esta revisión. Título, H1, descripción y canonical locales apuntan al servicio y a la ruta prevista. | Falta cotejar contenido público y descripción. |
+| Equipos de bombeo | El resultado público muestra `Motobombas y Equipos de Bombeo en Cali | RHS SAS` y el H1 «Motobombas y equipos de bombeo en Cali», iguales a los locales. | Coincide; ruta indexada conservada. |
+| Equipos para piscinas | El resultado público muestra `Equipos para Piscinas en Cali | RHS SAS` y el H1 «Equipos para piscinas: instalación y suministro», iguales a los locales. Los temas principales también coinciden. | Coincide; esta es la única URL local para piscinas. |
+| Equipos y accesorios | URL confirmada en Search Console. El lector web no permitió contrastar el contenido público. El título, H1, descripción y canonical locales describen venta de equipos y accesorios en Cali. | Falta cotejar contenido público y descripción. |
+| Motobombas de agua potable | URL añadida al proyecto por solicitud del usuario; todavía sin indexación confirmada. Título, H1, descripción y canonical son propios. Reescribí el cuerpo para enfocarlo en pozos, abastecimiento, instalación y mantenimiento de motobombas para agua potable. | Contenido diferenciado; pendiente validación factual de RHS y estado de indexación. |
+
+Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agua-potable` fue informada por el usuario. El lector web no expone las meta descripciones exactas y no pudo abrir todas las páginas, así que la comparación de esos datos queda pendiente de Search Console/Wix. Los titles y H1 sí se contrastaron en resultados públicos para portada, contacto, bombeo y piscinas.
+
+#### Enlaces internos y sitemap
+
+- Se revisaron los enlaces internos con fragmento (`#...`) en todas las páginas locales; los destinos y anchors existen, incluidos `#nosotros` y `#proyectos`.
+- El sitemap contiene siete URLs: las seis reportadas por Search Console más `/motobombas-agua-potable`. No incluye la URL duplicada de piscinas ni rutas retiradas.
+- El sitemap mantiene `lastmod` en `2026-11-22` para las páginas anteriores y no incluye `lastmod` para motobombas. Confirmar fechas reales antes de publicar; no se deben actualizar con fechas estimadas.
+- No se detectaron URLs del inventario actual sin archivo local. La verificación final de rutas antiguas adicionales queda sujeta al historial completo de Search Console/Wix.
 
 ### 2. Marca y material visual
 
@@ -61,17 +83,17 @@ Los archivos de servicio conservan el mismo slug sin extensión para GitHub Page
 - [ ] Revisar mantenimiento, bombeo, piscinas, equipos/accesorios y las dos rutas adicionales.
 - [ ] Recuperar información útil del sitio público que falte en la versión local.
 - [ ] Mejorar títulos y subtítulos para que cada página describa claramente su servicio y ubicación.
-- [ ] Validar cifras, afirmaciones sobre normas/certificaciones y datos de clientes con RHS.
+- [x] RHS confirmó cifras y referencias técnicas; mantener el bloque de clientes existente preparado para añadir nombres y logos más adelante.
 
 **Criterio de cierre:** contenido vigente, coherente entre páginas y aprobado por el equipo.
 
 ### 5. Contacto y conversión
 
-- [ ] Confirmar teléfono, WhatsApp, correo y área de atención.
-- [ ] Probar el recorrido del formulario y decidir si se conserva WhatsApp o se conecta un servicio de recepción.
-- [ ] Verificar mensajes de éxito/error, campos obligatorios y eventos de analítica.
+- [x] Priorizar teléfono, WhatsApp y correo; retirar el formulario por decisión de RHS.
+- [ ] Verificar enlaces `wa.me`, `tel:` y `mailto:` en móvil y escritorio.
+- [ ] Configurar y comprobar los eventos `click_whatsapp`, `click_telefono`, `click_email` y `click_cotizar` en Google Tag Manager.
 
-**Criterio de cierre:** una solicitud de prueba llega al destino previsto y el usuario recibe confirmación clara.
+**Criterio de cierre:** los tres canales abren el destino previsto y sus eventos quedan medidos.
 
 ### 6. Accesibilidad, rendimiento y detalles técnicos
 
@@ -95,17 +117,18 @@ Los archivos de servicio conservan el mismo slug sin extensión para GitHub Page
 
 - [ ] Integrar los cambios en la rama de publicación mediante el flujo Git acordado.
 - [ ] Publicar en una ventana coordinada con el compañero.
-- [ ] Verificar páginas, formulario, HTTPS, Search Console y analítica en el dominio real.
+- [ ] Verificar páginas, canales de contacto, HTTPS, Search Console y analítica en el dominio real.
 - [ ] Vigilar errores de rastreo, páginas no encontradas y contactos recibidos después del cambio.
 
 **Criterio de cierre:** el sitio nuevo funciona en producción y las páginas principales responden bajo sus URLs esperadas.
 
 ## Hallazgos iniciales
 
-- El proyecto local conserva las seis URLs reportadas por Search Console y suma dos páginas para las URLs adicionales que el usuario pidió indexar.
+- El proyecto local conserva las seis URLs del reporte de Search Console y añade una página para la ruta adicional de motobombas de agua potable.
+- «Motobombas de agua potable» ya aparece en el submenú Servicios y en los enlaces de pie de todas las páginas locales.
 - La portada y la página de bombeo públicas conservan contenido y nombres de ruta que también están presentes en el proyecto local.
 - El menú local enlaza «Proyectos» a `/#proyectos`; verificar que exista ese `id` en la portada.
-- El formulario local abre WhatsApp mientras `formEndpoint` permanezca vacío.
+- RHS decidió quitar el formulario y destacar WhatsApp, llamada telefónica y correo en la página de contacto.
 - Las cifras de proyectos, constructores y premios requieren confirmación antes de republicarse.
 
 ## Acuerdos de Git

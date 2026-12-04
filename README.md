@@ -15,8 +15,7 @@ Sitio estático en HTML, CSS y JavaScript puro, con enfoque mobile first, para p
   contacto.html                                /contacto
   404.html  robots.txt  sitemap.xml  CNAME  .nojekyll
 /styles/main.css       estilos (colores y medidas en :root, al inicio del archivo)
-/js/main.js            menú, contadores, eventos de GTM y formulario
-/js/config.js          número de WhatsApp y servicio de formularios
+/js/main.js            menú, contadores y eventos de GTM
 /image/                imágenes (ver tabla)
 /videos/               videos (opcional)
 ```
@@ -69,9 +68,9 @@ Aspectos que conviene verificar en su plan de GitHub:
 ## Lista de verificación antes de apuntar el dominio
 
 - [ ] Imágenes colocadas y textos `alt` revisados.
-- [ ] Formulario: crear una cuenta en un servicio de formularios (Formspree, Web3Forms u otro) y pegar la URL en `js/config.js` → `formEndpoint`. Mientras esté vacío, el formulario abre WhatsApp con la solicitud redactada.
+- [ ] Comprobar en móvil y escritorio los enlaces de WhatsApp, llamada telefónica y correo.
 - [ ] Confirmar que +57 310 3585827 es también el número de WhatsApp.
-- [ ] En Google Tag Manager (GTM-WHKBWDS8): crear las etiquetas de Google Analytics 4 y de conversiones de Google Ads con los eventos `click_telefono`, `click_whatsapp`, `click_cotizar` y `generate_lead` (los envía `js/main.js` a `dataLayer`).
+- [ ] En Google Tag Manager (GTM-WHKBWDS8): configurar las etiquetas de Google Analytics 4 y conversiones de Google Ads para `click_telefono`, `click_whatsapp`, `click_email` y `click_cotizar` (eventos enviados por `js/main.js` a `dataLayer`).
 - [ ] Confirmar en Search Console que la etiqueta `google-site-verification` sigue presente y enviar `https://www.redcontraincendios.net/sitemap.xml`.
-- [ ] Validar las cifras de la sección Nosotros (75 proyectos, 350 constructores, 3 premios), copiadas del sitio anterior.
+- [x] Cifras de la sección Nosotros (75 proyectos, 350 constructores, 3 premios) confirmadas por RHS.
 - [ ] Probar con PageSpeed Insights y la Prueba de resultados enriquecidos de Google.
