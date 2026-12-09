@@ -15,7 +15,7 @@ Objetivo: renovar el sitio para su reemplazo público conservando las URLs exist
 
 - [x] Registrar cada URL pública actual y asociarla a su archivo HTML local.
 - [x] Conservar los slugs actuales y canonicals locales en el mismo dominio; las descripciones meta se podrán optimizar y no tienen que copiarse literalmente de Wix.
-- [ ] Terminar de cotejar títulos, H1 y contenido principal de todas las páginas con Wix.
+- [x] Terminar de cotejar títulos, H1 y contenido principal de todas las páginas con Wix; RHS confirma el cotejo.
 - [x] Revisar enlaces internos, anchors y sitemap; anotar cualquier ruta actual que no exista en la nueva versión.
 - [x] Confirmar cifras y referencias técnicas; conservar el bloque de clientes listo para añadir logos nuevos cuando RHS los comparta.
 
@@ -71,9 +71,9 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 
 ### 3. Portada y navegación
 
-- [ ] Priorizar en la portada la propuesta de valor, zona atendida y llamadas a cotizar/contactar.
-- [ ] Mejorar jerarquía visual, espaciado, lectura y presentación de servicios, confianza y proyectos.
-- [ ] Corregir el enlace «Proyectos» para que apunte a un `id` existente.
+- [x] Priorizar en la portada la propuesta de valor, expansión de cobertura y llamadas a cotizar/contactar.
+- [x] Mejorar la jerarquía de la portada y la lectura de los servicios, manteniendo visibles los elementos de confianza y proyectos.
+- [x] Verificar que el enlace «Proyectos» apunte a un `id` existente (`#proyectos`).
 - [ ] Revisar menú y barra de contacto en móvil y escritorio.
 
 **Criterio de cierre:** navegación clara; todos los CTA y anchors llevan al destino correcto en móvil y escritorio.

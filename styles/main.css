@@ -141,6 +141,9 @@ p { margin: 0 0 1em; }
 .hero-grid { display: grid; gap: 2rem; padding: 2.75rem 0 2.5rem; align-items: center; }
 .tagline { font: 600 1.35rem/1.2 var(--font-head); color: var(--signal); margin-bottom: 1rem; letter-spacing: 0.02em; }
 .hero .lead { color: #D3DDE4; }
+.hero-audience { max-width: 40rem; color: #fff; font-weight: 500; }
+.hero-phone { display: inline-flex; align-items: center; min-height: 3rem; color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+.hero-phone:hover { color: var(--signal); }
 .hero-art svg { width: 100%; height: auto; }
 
 /* Escena animada: el agua llena la tubería y los rociadores descargan */
@@ -279,6 +282,8 @@ p { margin: 0 0 1em; }
   .menu { display: block; position: static; background: none; border: 0; max-height: none; overflow: visible; }
   .menu > ul { display: flex; gap: 0.25rem; }
   .menu a, .sub-toggle { width: auto; min-height: 0; padding: 0.55rem 0.9rem; border: 0; }
+  .menu .nav-cta { padding-inline: 1rem; margin-left: 0.35rem; background: var(--pipe); border-radius: 4px; font-weight: 600; }
+  .menu .nav-cta:hover { background: var(--pipe-dark); color: #fff; }
   .has-sub { position: relative; }
   .sub { position: absolute; top: 100%; left: 0; min-width: 16rem; background: var(--steel-2); border-top: 3px solid var(--pipe); }
   .has-sub:hover > .sub, .has-sub:focus-within > .sub { display: block; }
@@ -286,7 +291,7 @@ p { margin: 0 0 1em; }
 
   .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 3rem; padding: 4.5rem 0 4rem; }
   .section { padding: 5rem 0; }
-  .cards { grid-template-columns: repeat(4, 1fr); }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .split { grid-template-columns: 1.6fr 1fr; gap: 3rem; align-items: start; }
   .about-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
