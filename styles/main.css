@@ -9,7 +9,7 @@
   --pipe: #C1272D;
   --pipe-dark: #7F161C;
   --steel: #0F1E2B;
-  --steel-2: #1A2E40;
+  --steel-2: #263D52;
   --water: #22B3D9;
   --water-dark: #0B6F8C;
   --water-light: #8FD9F7;
@@ -27,7 +27,7 @@
 
   --gutter: 1.25rem;
   --max: 72rem;
-  --header-h: 4rem;
+  --header-h: 4.5rem;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -86,13 +86,12 @@ p { margin: 0 0 1em; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 
 /* ---------- Encabezado y menú ---------- */
-.site-header { position: sticky; top: 0; z-index: 50; background: var(--steel); color: #fff; }
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--steel-2); color: #fff; }
 .bar { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: 0.65rem; color: #fff; text-decoration: none; }
 .brand:hover { color: #fff; }
-.brand img { width: auto; height: 2.75rem; border-radius: 4px; background: #fff; }
-.brand-name { display: block; font: 700 1.6rem/1 var(--font-head); letter-spacing: 0.03em; }
-.brand-sub { display: block; font: 400 0.72rem/1.25 var(--font-body); color: #B8C6D0; }
+.brand img { width: 3.5rem; height: 3.5rem; flex: 0 0 auto; object-fit: contain; border-radius: 4px; background: var(--steel); }
+.brand-sub { display: block; max-width: 12rem; font: 500 1rem/1.25 var(--font-body); color: #FFFFFF; }
 
 .nav-toggle {
   width: 3rem; height: 3rem; display: grid; place-items: center;

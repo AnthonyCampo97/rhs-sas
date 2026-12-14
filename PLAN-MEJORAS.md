@@ -11,7 +11,7 @@ Objetivo: renovar el sitio para su reemplazo público conservando las URLs exist
 
 ## Etapas de trabajo
 
-### 1. Línea base: rutas, SEO y contenido — En curso
+### 1. Línea base: rutas, SEO y contenido — Completada
 
 - [x] Registrar cada URL pública actual y asociarla a su archivo HTML local.
 - [x] Conservar los slugs actuales y canonicals locales en el mismo dominio; las descripciones meta se podrán optimizar y no tienen que copiarse literalmente de Wix.
@@ -77,6 +77,8 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 - [ ] Revisar menú y barra de contacto en móvil y escritorio.
 
 **Criterio de cierre:** navegación clara; todos los CTA y anchors llevan al destino correcto en móvil y escritorio.
+
+Nota de avance: RHS revisó la cabecera en la vista previa de Go Live y aprobó la ubicación del nuevo logo, el texto de marca y el contraste del fondo. Se actualizaron las referencias al logo y se unificaron los nombres de equipos de bombeo y piscina en los menús. Sigue pendiente la revisión completa del menú y de la barra de contacto en móvil y escritorio.
 
 ### 4. Páginas de servicios y contenido técnico
 
