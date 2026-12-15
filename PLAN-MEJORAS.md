@@ -2,6 +2,8 @@
 
 Objetivo: renovar el sitio para su reemplazo público conservando las URLs existentes y la presencia orgánica de RHS.
 
+Fecha objetivo: migrar el dominio a GitHub Pages y lanzar el sitio desde este repositorio el 19/12/2026.
+
 ## Reglas del proyecto
 
 - No renombrar las páginas HTML ni cambiar los slugs actuales sin documentar y aprobar una redirección equivalente.
@@ -63,6 +65,7 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 ### 2. Marca y material visual
 
 - [ ] Confirmar el logo oficial, variantes y uso en fondo claro/oscuro.
+- [x] Integrar y acondicionar los cinco logos de clientes disponibles en `image/clientes/`.
 - [ ] Elegir fotografías reales por página y sección; retirar imágenes de relleno o repetidas.
 - [ ] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
 - [ ] Preparar imágenes sociales de portada y revisar el favicon.
