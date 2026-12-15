@@ -64,9 +64,10 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 
 ### 2. Marca y material visual
 
-- [ ] Confirmar el logo oficial, variantes y uso en fondo claro/oscuro.
+- [x] Confirmar y aplicar el logo oficial RHS en la cabecera sobre fondo oscuro.
+- [ ] Confirmar variantes del logo y su uso en fondos claros y oscuros.
 - [x] Integrar y acondicionar los cinco logos de clientes disponibles en `image/clientes/`.
-- [ ] Elegir fotografías reales por página y sección; retirar imágenes de relleno o repetidas.
+- [x] Elegir fotografías reales por página y sección; retirar imágenes que no correspondían al servicio o estaban repetidas.
 - [ ] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
 - [ ] Preparar imágenes sociales de portada y revisar el favicon.
 
@@ -81,7 +82,7 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 
 **Criterio de cierre:** navegación clara; todos los CTA y anchors llevan al destino correcto en móvil y escritorio.
 
-Nota de avance: RHS revisó la cabecera en la vista previa de Go Live y aprobó la ubicación del nuevo logo, el texto de marca y el contraste del fondo. Se actualizaron las referencias al logo y se unificaron los nombres de equipos de bombeo y piscina en los menús. Sigue pendiente la revisión completa del menú y de la barra de contacto en móvil y escritorio.
+Nota de avance: RHS revisó la cabecera en la vista previa de Go Live y aprobó la ubicación del nuevo logo, el texto de marca y el contraste del fondo. Se actualizaron las referencias al logo y se unificaron los nombres de equipos de bombeo y piscina en los menús. Se seleccionaron fotos específicas para bombeo, motobombas de agua potable, equipos/accesorios y mantenimiento; resta revisar visualmente recortes, proporciones, alt y peso de todas las imágenes. Sigue pendiente la revisión completa del menú y de la barra de contacto en móvil y escritorio.
 
 ### 4. Páginas de servicios y contenido técnico
 
