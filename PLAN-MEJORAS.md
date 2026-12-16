@@ -68,10 +68,13 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 - [ ] Confirmar variantes del logo y su uso en fondos claros y oscuros.
 - [x] Integrar y acondicionar los cinco logos de clientes disponibles en `image/clientes/`.
 - [x] Elegir fotografías reales por página y sección; retirar imágenes que no correspondían al servicio o estaban repetidas.
-- [ ] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
-- [ ] Preparar imágenes sociales de portada y revisar el favicon.
+- [x] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
+- [x] Preparar la imagen social Open Graph de portada y actualizar sus referencias.
+- [x] Revisar e integrar un favicon SVG con las iniciales RHS.
 
 **Criterio de cierre:** identidad e imágenes aprobadas, cargan correctamente y representan los servicios reales.
+
+Nota de avance: se generó `image/og-rhs-colombia.jpg` en 1200×630 y se enlazó desde Open Graph, Twitter Cards y los datos estructurados. El favicon usa el monograma SVG RHS.
 
 ### 3. Portada y navegación
 
@@ -82,7 +85,7 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 
 **Criterio de cierre:** navegación clara; todos los CTA y anchors llevan al destino correcto en móvil y escritorio.
 
-Nota de avance: RHS revisó la cabecera en la vista previa de Go Live y aprobó la ubicación del nuevo logo, el texto de marca y el contraste del fondo. Se actualizaron las referencias al logo y se unificaron los nombres de equipos de bombeo y piscina en los menús. Se seleccionaron fotos específicas para bombeo, motobombas de agua potable, equipos/accesorios y mantenimiento; resta revisar visualmente recortes, proporciones, alt y peso de todas las imágenes. Sigue pendiente la revisión completa del menú y de la barra de contacto en móvil y escritorio.
+Nota de avance: RHS revisó la cabecera en la vista previa de Go Live y aprobó la ubicación del nuevo logo, el texto de marca y el contraste del fondo. Se actualizaron las referencias al logo y se unificaron los nombres de equipos de bombeo y piscina en los menús. Se seleccionaron fotos específicas para bombeo, motobombas de agua potable, equipos/accesorios y mantenimiento. Se revisaron descripciones y proporciones, se ajustaron dimensiones declaradas y se generaron versiones optimizadas de las imágenes con mayor peso, conservando los originales. El código del menú móvil y la barra de contacto se revisaron: el menú actualiza `aria-expanded`, permite cerrar con Escape y la barra fija se oculta en escritorio. Falta confirmar visualmente el menú abierto y la barra en Go Live, en móvil y escritorio.
 
 ### 4. Páginas de servicios y contenido técnico
 
