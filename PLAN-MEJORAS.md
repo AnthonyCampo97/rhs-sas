@@ -65,7 +65,7 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 ### 2. Marca y material visual
 
 - [x] Confirmar y aplicar el logo oficial RHS en la cabecera sobre fondo oscuro.
-- [ ] Confirmar variantes del logo y su uso en fondos claros y oscuros.
+- [x] Confirmar variantes del logo y su uso en fondos claros y oscuros; RHS aprueba su aplicación.
 - [x] Integrar y acondicionar los cinco logos de clientes disponibles en `image/clientes/`.
 - [x] Elegir fotografías reales por página y sección; retirar imágenes que no correspondían al servicio o estaban repetidas.
 - [x] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
@@ -91,9 +91,12 @@ Nota de avance: RHS revisó la cabecera en Go Live y aprobó el logo y su contra
 
 ### 4. Páginas de servicios y contenido técnico
 
-- [ ] Revisar mantenimiento, bombeo, piscinas, equipos/accesorios y las dos rutas adicionales.
-- [ ] Recuperar información útil del sitio público que falte en la versión local.
-- [ ] Mejorar títulos y subtítulos para que cada página describa claramente su servicio y ubicación.
+- [x] Revisar la estructura, llamadas a cotizar y contenido local de las páginas de servicios.
+- [x] Adoptar la versión 2 como fuente editorial; no depender de copiar textos de la versión anterior.
+- [x] Unificar titles, H1 y títulos Open Graph/Twitter con estilo consistente y cobertura nacional.
+- [ ] Validar con RHS los detalles técnicos de mantenimiento, accesorios y motobombas para agua potable.
+- [x] Pulir titles, metadescripciones y textos Open Graph/Twitter de V2 para claridad, coherencia y conversión.
+- [x] Ajustar títulos y H1 de piscinas y equipos/accesorios para indicar servicio y cobertura en Colombia.
 - [x] RHS confirmó cifras y referencias técnicas; mantener el bloque de clientes existente preparado para añadir nombres y logos más adelante.
 
 **Criterio de cierre:** contenido vigente, coherente entre páginas y aprobado por el equipo.
@@ -117,7 +120,7 @@ Nota de avance: RHS revisó la cabecera en Go Live y aprobó el logo y su contra
 
 ### 7. SEO y preparación del reemplazo
 
-- [ ] Comparar todas las rutas públicas y locales, canonical, títulos, descripciones y sitemap.
+- [ ] Auditar las rutas de V2 frente a las URLs indexadas para preservar slugs, canonicals, títulos, descripciones y sitemap, sin copiar los textos de la versión anterior.
 - [ ] Confirmar que Search Console y analítica continúan correctamente configuradas.
 - [ ] Revisar redirecciones necesarias para URLs antiguas adicionales, si el hosting las permite.
 - [ ] Preparar una lista de verificación de publicación y reversión.
