@@ -71,6 +71,20 @@
     </nav>
   </div>
 </header>
+<dialog class="welcome-modal" id="welcome-modal" aria-labelledby="welcome-modal-title" aria-describedby="welcome-modal-description">
+  <div class="welcome-modal__visual">
+    <img src="image/og-rhs-colombia.jpg" alt="RHS SAS ofrece soluciones de redes contra incendios, bombeo y piscinas en Colombia" width="1200" height="630" fetchpriority="high">
+    <button class="welcome-modal__close" type="button" aria-label="Cerrar ventana de bienvenida" data-welcome-close>Cerrar <span aria-hidden="true">×</span></button>
+  </div>
+  <div class="welcome-modal__body">
+    <h2 id="welcome-modal-title">Soluciones hidráulicas para tu proyecto</h2>
+    <p id="welcome-modal-description">Conoce nuestros servicios y solicita asesoría para proyectos en distintas regiones de Colombia.</p>
+    <div class="welcome-modal__actions">
+      <a class="btn btn-primary" href="contacto" data-cta="modal-bienvenida">Cotizar</a>
+      <a class="btn btn-outline" href="#servicios" data-pos="modal-bienvenida" data-welcome-action>Ver servicios</a>
+    </div>
+  </div>
+</dialog>
 <main id="contenido">
 <section class="hero">
   <div class="container hero-grid">

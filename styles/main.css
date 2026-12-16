@@ -107,6 +107,27 @@ p { margin: 0 0 1em; }
 .nav-toggle[aria-expanded="true"] span::before { transform: translateY(7px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] span::after { transform: translateY(-7px) rotate(-45deg); }
 
+/* Ventana de bienvenida de la portada */
+.welcome-modal {
+  width: min(46rem, calc(100% - 2rem)); max-width: none; max-height: min(90dvh, 48rem);
+  padding: 0; overflow: auto; border: 0; border-radius: 10px; color: var(--ink);
+  background: var(--white); box-shadow: 0 1.5rem 5rem rgba(0, 0, 0, 0.35);
+}
+.welcome-modal::backdrop { background: rgba(7, 17, 26, 0.76); }
+.welcome-modal__visual { position: relative; }
+.welcome-modal__visual img { width: 100%; height: auto; aspect-ratio: 1200/630; object-fit: cover; }
+.welcome-modal__close {
+  position: absolute; top: 0.75rem; right: 0.75rem; min-height: 2.75rem; padding: 0.4rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.75); border-radius: 999px; color: #fff;
+  background: rgba(15, 30, 43, 0.9); font: 600 0.9rem/1 var(--font-body); cursor: pointer;
+}
+.welcome-modal__close span { margin-left: 0.3rem; font-size: 1.15rem; }
+.welcome-modal__body { padding: 1.25rem clamp(1rem, 3vw, 2rem) 1.5rem; text-align: center; }
+.welcome-modal__body h2 { margin-bottom: 0.5rem; }
+.welcome-modal__body p { margin: 0 auto 1rem; max-width: 38rem; }
+.welcome-modal__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.welcome-modal__actions .btn { min-width: 10rem; }
+
 .menu {
   display: none; position: absolute; left: 0; right: 0; top: 100%;
   background: var(--steel-2); border-top: 3px solid var(--pipe);

@@ -81,6 +81,28 @@
     });
   }
 
+  /* ---------- Bienvenida de portada: una vez por sesión ---------- */
+  var bienvenida = d.getElementById("welcome-modal");
+  if (bienvenida && typeof bienvenida.showModal === "function") {
+    var claveBienvenida = "rhsWelcomeSeen";
+    var bienvenidaVista = false;
+    try { bienvenidaVista = window.sessionStorage.getItem(claveBienvenida) === "1"; } catch (e) {}
+    if (!bienvenidaVista) {
+      window.setTimeout(function () {
+        try { window.sessionStorage.setItem(claveBienvenida, "1"); } catch (e) {}
+        bienvenida.showModal();
+      }, 500);
+    }
+    bienvenida.querySelectorAll("[data-welcome-close], [data-welcome-action]").forEach(function (control) {
+      control.addEventListener("click", function () {
+        if (bienvenida.open) { bienvenida.close(); }
+      });
+    });
+    bienvenida.addEventListener("click", function (e) {
+      if (e.target === bienvenida && bienvenida.open) { bienvenida.close(); }
+    });
+  }
+
   /* ---------- Contadores de cifras ---------- */
   var contadores = d.querySelectorAll("[data-count]");
 

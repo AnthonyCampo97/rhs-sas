@@ -81,11 +81,13 @@ Nota de avance: se generó `image/og-rhs-colombia.jpg` en 1200×630 y se enlazó
 - [x] Priorizar en la portada la propuesta de valor, expansión de cobertura y llamadas a cotizar/contactar.
 - [x] Mejorar la jerarquía de la portada y la lectura de los servicios, manteniendo visibles los elementos de confianza y proyectos.
 - [x] Verificar que el enlace «Proyectos» apunte a un `id` existente (`#proyectos`).
-- [ ] Revisar menú y barra de contacto en móvil y escritorio.
+- [x] Verificar los canales de contacto en web y móvil; RHS confirma que WhatsApp, llamada y correo funcionan correctamente.
+- [x] Revisar visualmente el menú en móvil y escritorio; RHS confirma que ambas versiones están correctas.
+- [x] Añadir ventana de bienvenida en la portada con opciones para cerrar, cotizar y ver servicios; aparece una vez por sesión.
 
 **Criterio de cierre:** navegación clara; todos los CTA y anchors llevan al destino correcto en móvil y escritorio.
 
-Nota de avance: RHS revisó la cabecera en la vista previa de Go Live y aprobó la ubicación del nuevo logo, el texto de marca y el contraste del fondo. Se actualizaron las referencias al logo y se unificaron los nombres de equipos de bombeo y piscina en los menús. Se seleccionaron fotos específicas para bombeo, motobombas de agua potable, equipos/accesorios y mantenimiento. Se revisaron descripciones y proporciones, se ajustaron dimensiones declaradas y se generaron versiones optimizadas de las imágenes con mayor peso, conservando los originales. El código del menú móvil y la barra de contacto se revisaron: el menú actualiza `aria-expanded`, permite cerrar con Escape y la barra fija se oculta en escritorio. Falta confirmar visualmente el menú abierto y la barra en Go Live, en móvil y escritorio.
+Nota de avance: RHS revisó la cabecera en Go Live y aprobó el logo y su contraste. Se unificaron los nombres de servicios en los menús. El código del menú móvil actualiza `aria-expanded` y permite cerrar con Escape; RHS confirmó que el menú se ve correctamente en móvil y escritorio.
 
 ### 4. Páginas de servicios y contenido técnico
 
