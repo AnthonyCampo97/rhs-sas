@@ -2,7 +2,9 @@
 
 Objetivo: renovar el sitio para su reemplazo público conservando las URLs existentes y la presencia orgánica de RHS.
 
-Fecha objetivo: migrar el dominio a GitHub Pages y lanzar el sitio desde este repositorio el 19/12/2026.
+Fecha objetivo inicial: migrar el dominio a GitHub Pages el 19/12/2026.
+
+Estado: el sitio ya está desplegado en `https://www.redcontraincendios.net` con HTTPS activo. La publicación técnica quedó confirmada en diciembre de 2026; continúa el seguimiento de indexación y medición.
 
 ## Reglas del proyecto
 
@@ -120,8 +122,8 @@ Nota de avance: V2 es la fuente editorial. Se ajustaron frecuencias de mantenimi
 - [x] Revisar contraste, foco de teclado, textos alternativos, encabezados y movimiento reducido.
 - [x] Optimizar nueve imágenes de mayor peso y corregir sus dimensiones declaradas; conservar los originales.
 - [x] Revisar estrategia de carga: imágenes de contenido diferidas, fuentes con `display=swap`, GTM asíncrono y `main.js` con `defer`.
-- [ ] Comprobar página 404, enlaces externos, HTTPS, datos estructurados y metadatos sociales.
-- [ ] Revisar consola y errores de carga en las páginas principales.
+- [x] Confirmar HTTPS activo y enlace del crédito de Tech Master en HTTPS.
+- [ ] Revisar la página 404, datos estructurados, metadatos sociales y errores de carga en las páginas principales.
 
 **Criterio de cierre:** revisión manual completada en móvil y escritorio; sin errores visibles ni recursos rotos.
 
@@ -129,18 +131,22 @@ Nota de avance: la auditoría de contraste detectó texto blanco con contraste b
 
 ### 7. SEO y preparación del reemplazo
 
-- [ ] Auditar las rutas de V2 frente a las URLs indexadas para preservar slugs, canonicals, títulos, descripciones y sitemap, sin copiar los textos de la versión anterior.
+- [x] Auditar las rutas principales de V2 en producción: se conservan slugs, canonicals, títulos y encabezados; las siete páginas responden en el dominio final.
 - [ ] Confirmar que Search Console y analítica continúan correctamente configuradas.
 - [ ] Revisar redirecciones necesarias para URLs antiguas adicionales, si el hosting las permite.
-- [ ] Preparar una lista de verificación de publicación y reversión.
+- [ ] Documentar una lista final de publicación y reversión del DNS para futuras actualizaciones.
+
+Nota posterior al despliegue: Search Console aceptó el sitemap, pero en la captura del 17/12/2026 su última lectura aún figuraba como 25/11/2025 y mostraba cero páginas descubiertas. El sitemap público contiene siete URLs; seis conservan `lastmod` de `2026-11-22` y motobombas no tiene fecha. Corregir `lastmod` solo según fechas reales y volver a revisar el informe después del reprocesamiento. El flujo GA4 `G-41DLRYLLFE` aparece en GTM, pero RHS no encuentra la propiedad en su selector; confirmar titularidad/acceso con el analista antes de crear otro flujo. Tag Assistant mostró “No conectado”; “TechSol - Vista de página 61038” disparó en portada, mientras las etiquetas de llamada y WhatsApp no dispararon en el resumen. El analista debe confirmar si el disparo de conversión por vista de página es intencional y probar los eventos de clic.
 
 **Criterio de cierre:** aprobación del equipo para reemplazar el sitio; rutas y señales SEO críticas verificadas.
 
-### 8. Publicación y seguimiento
+### 8. Publicación y seguimiento — Desplegada; seguimiento abierto
 
-- [ ] Integrar los cambios en la rama de publicación mediante el flujo Git acordado.
-- [ ] Publicar en una ventana coordinada con el compañero.
-- [ ] Verificar páginas, canales de contacto, HTTPS, Search Console y analítica en el dominio real.
+- [x] Integrar los cambios en la rama de publicación mediante el flujo Git acordado; RHS confirmó el push.
+- [x] Publicar el dominio en GitHub Pages y activar HTTPS.
+- [x] Verificar en producción las siete rutas principales, sus canonicals y la redirección del dominio raíz a `www`.
+- [x] RHS confirmó que WhatsApp, llamada y correo funcionan en web y móvil.
+- [ ] Confirmar la lectura e indexación de las páginas en Search Console y cerrar la validación de GA4/Google Ads con el administrador del contenedor.
 - [ ] Vigilar errores de rastreo, páginas no encontradas y contactos recibidos después del cambio.
 
 **Criterio de cierre:** el sitio nuevo funciona en producción y las páginas principales responden bajo sus URLs esperadas.
