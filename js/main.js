@@ -103,6 +103,18 @@
     });
   }
 
+  /* ---------- Cinta de logos de clientes ---------- */
+  var clientStrip = d.querySelector(".client-strip");
+  var clientStripToggle = clientStrip && clientStrip.querySelector(".client-strip__toggle");
+  if (clientStrip && clientStripToggle) {
+    clientStrip.classList.add("has-controls");
+    clientStripToggle.addEventListener("click", function () {
+      var pausada = clientStrip.classList.toggle("is-paused");
+      clientStripToggle.setAttribute("aria-pressed", String(pausada));
+      clientStripToggle.setAttribute("aria-label", pausada ? "Reanudar desplazamiento" : "Pausar desplazamiento");
+    });
+  }
+
   /* ---------- Contadores de cifras ---------- */
   var contadores = d.querySelectorAll("[data-count]");
 

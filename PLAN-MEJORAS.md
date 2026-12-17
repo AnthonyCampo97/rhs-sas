@@ -19,7 +19,7 @@ Fecha objetivo: migrar el dominio a GitHub Pages y lanzar el sitio desde este re
 - [x] Conservar los slugs actuales y canonicals locales en el mismo dominio; las descripciones meta se podrán optimizar y no tienen que copiarse literalmente de Wix.
 - [x] Terminar de cotejar títulos, H1 y contenido principal de todas las páginas con Wix; RHS confirma el cotejo.
 - [x] Revisar enlaces internos, anchors y sitemap; anotar cualquier ruta actual que no exista en la nueva versión.
-- [x] Confirmar cifras y referencias técnicas; conservar el bloque de clientes listo para añadir logos nuevos cuando RHS los comparta.
+- [x] Confirmar cifras y referencias técnicas; mantener el bloque de clientes actualizado con los logos disponibles.
 
 **Criterio de cierre:** rutas y canonicals locales preservan las URLs públicas que RHS decidió conservar; títulos y contenido revisados y hechos confirmados por RHS.
 
@@ -66,7 +66,7 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 
 - [x] Confirmar y aplicar el logo oficial RHS en la cabecera sobre fondo oscuro.
 - [x] Confirmar variantes del logo y su uso en fondos claros y oscuros; RHS aprueba su aplicación.
-- [x] Integrar y acondicionar los cinco logos de clientes disponibles en `image/clientes/`.
+- [x] Integrar y acondicionar los seis logos de clientes disponibles en `image/clientes/`.
 - [x] Elegir fotografías reales por página y sección; retirar imágenes que no correspondían al servicio o estaban repetidas.
 - [x] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
 - [x] Preparar la imagen social Open Graph de portada y actualizar sus referencias.
@@ -80,6 +80,7 @@ Nota de avance: se generó `image/og-rhs-colombia.jpg` en 1200×630 y se enlazó
 
 - [x] Priorizar en la portada la propuesta de valor, expansión de cobertura y llamadas a cotizar/contactar.
 - [x] Mejorar la jerarquía de la portada y la lectura de los servicios, manteniendo visibles los elementos de confianza y proyectos.
+- [x] Presentar los seis logos en una cinta horizontal continua, con control de pausa y alternativa estática para movimiento reducido.
 - [x] Verificar que el enlace «Proyectos» apunte a un `id` existente (`#proyectos`).
 - [x] Verificar los canales de contacto en web y móvil; RHS confirma que WhatsApp, llamada y correo funcionan correctamente.
 - [x] Revisar visualmente el menú en móvil y escritorio; RHS confirma que ambas versiones están correctas.
@@ -94,29 +95,37 @@ Nota de avance: RHS revisó la cabecera en Go Live y aprobó el logo y su contra
 - [x] Revisar la estructura, llamadas a cotizar y contenido local de las páginas de servicios.
 - [x] Adoptar la versión 2 como fuente editorial; no depender de copiar textos de la versión anterior.
 - [x] Unificar titles, H1 y títulos Open Graph/Twitter con estilo consistente y cobertura nacional.
-- [ ] Validar con RHS los detalles técnicos de mantenimiento, accesorios y motobombas para agua potable.
+- [x] Revisar y precisar el texto técnico general: frecuencias dependen del sistema y las piezas se describen según diseño, fabricante y aplicación.
+- [ ] Confirmar con RHS la disponibilidad de productos y el alcance real de los servicios de mantenimiento y motobombas para agua potable.
 - [x] Pulir titles, metadescripciones y textos Open Graph/Twitter de V2 para claridad, coherencia y conversión.
 - [x] Ajustar títulos y H1 de piscinas y equipos/accesorios para indicar servicio y cobertura en Colombia.
-- [x] RHS confirmó cifras y referencias técnicas; mantener el bloque de clientes existente preparado para añadir nombres y logos más adelante.
+- [x] RHS confirmó cifras y referencias técnicas; el bloque de clientes ya incluye los seis logos recibidos.
+- [x] Ampliar las preguntas frecuentes con cobertura nacional, datos útiles para cotizar y mantenimiento de sistemas existentes; sincronizar el contenido visible con FAQ estructurado.
 
 **Criterio de cierre:** contenido vigente, coherente entre páginas y aprobado por el equipo.
+
+Nota de avance: V2 es la fuente editorial. Se ajustaron frecuencias de mantenimiento y descripciones de materiales y bombas para evitar generalizaciones; falta confirmar con RHS disponibilidad de productos y alcance operativo de los servicios.
 
 ### 5. Contacto y conversión
 
 - [x] Priorizar teléfono, WhatsApp y correo; retirar el formulario por decisión de RHS.
-- [ ] Verificar enlaces `wa.me`, `tel:` y `mailto:` en móvil y escritorio.
-- [ ] Configurar y comprobar los eventos `click_whatsapp`, `click_telefono`, `click_email` y `click_cotizar` en Google Tag Manager.
+- [x] RHS confirmó que los enlaces `wa.me`, `tel:` y `mailto:` funcionan en móvil y escritorio.
+- [x] Emitir desde el sitio los eventos `click_whatsapp`, `click_telefono`, `click_email` y `click_cotizar` al `dataLayer`.
+- [ ] Confirmar que Google Tag Manager tenga activadores/etiquetas para esos eventos y probarlos en modo de vista previa.
 
 **Criterio de cierre:** los tres canales abren el destino previsto y sus eventos quedan medidos.
 
 ### 6. Accesibilidad, rendimiento y detalles técnicos
 
-- [ ] Revisar contraste, foco de teclado, textos alternativos, encabezados y movimiento reducido.
-- [ ] Optimizar peso y carga de imágenes; revisar fuentes y scripts externos.
+- [x] Revisar contraste, foco de teclado, textos alternativos, encabezados y movimiento reducido.
+- [x] Optimizar nueve imágenes de mayor peso y corregir sus dimensiones declaradas; conservar los originales.
+- [x] Revisar estrategia de carga: imágenes de contenido diferidas, fuentes con `display=swap`, GTM asíncrono y `main.js` con `defer`.
 - [ ] Comprobar página 404, enlaces externos, HTTPS, datos estructurados y metadatos sociales.
 - [ ] Revisar consola y errores de carga en las páginas principales.
 
 **Criterio de cierre:** revisión manual completada en móvil y escritorio; sin errores visibles ni recursos rotos.
+
+Nota de avance: la auditoría de contraste detectó texto blanco con contraste bajo en los botones verdes. Se oscureció el verde; también se confirmó un H1 por página, atributos alt en imágenes, foco visible y reglas para movimiento reducido.
 
 ### 7. SEO y preparación del reemplazo
 
