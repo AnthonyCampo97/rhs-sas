@@ -90,7 +90,7 @@ p { margin: 0 0 1em; }
 .bar { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: 0.65rem; color: #fff; text-decoration: none; }
 .brand:hover { color: #fff; }
-.brand img { width: 3.5rem; height: 3.5rem; flex: 0 0 auto; object-fit: contain; border-radius: 4px; background: var(--steel); }
+.brand img { width: 3.5rem; height: 3.5rem; flex: 0 0 auto; object-fit: contain; padding: 0.2rem; box-sizing: border-box; border-radius: 4px; background: #fff; }
 .brand-sub { display: block; max-width: 12rem; font: 500 1rem/1.25 var(--font-body); color: #FFFFFF; }
 
 .nav-toggle {

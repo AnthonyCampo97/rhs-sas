@@ -68,7 +68,7 @@ Search Console confirma rastreo para seis URLs; la solicitud de `/motobombas-agu
 
 - [x] Confirmar y aplicar el logo oficial RHS en la cabecera sobre fondo oscuro.
 - [x] Confirmar variantes del logo y su uso en fondos claros y oscuros; RHS aprueba su aplicación.
-- [x] Integrar y acondicionar los seis logos de clientes disponibles en `image/clientes/`.
+- [x] Integrar y acondicionar los siete logos de clientes disponibles en `image/clientes/`.
 - [x] Elegir fotografías reales por página y sección; retirar imágenes que no correspondían al servicio o estaban repetidas.
 - [x] Definir recortes, proporciones, textos alternativos y tamaños optimizados.
 - [x] Preparar la imagen social Open Graph de portada y actualizar sus referencias.
@@ -82,7 +82,7 @@ Nota de avance: se generó `image/og-rhs-colombia.jpg` en 1200×630 y se enlazó
 
 - [x] Priorizar en la portada la propuesta de valor, expansión de cobertura y llamadas a cotizar/contactar.
 - [x] Mejorar la jerarquía de la portada y la lectura de los servicios, manteniendo visibles los elementos de confianza y proyectos.
-- [x] Presentar los seis logos en una cinta horizontal continua, con control de pausa y alternativa estática para movimiento reducido.
+- [x] Presentar los siete logos en una cinta horizontal continua, con control de pausa y alternativa estática para movimiento reducido.
 - [x] Verificar que el enlace «Proyectos» apunte a un `id` existente (`#proyectos`).
 - [x] Verificar los canales de contacto en web y móvil; RHS confirma que WhatsApp, llamada y correo funcionan correctamente.
 - [x] Revisar visualmente el menú en móvil y escritorio; RHS confirma que ambas versiones están correctas.
@@ -101,7 +101,7 @@ Nota de avance: RHS revisó la cabecera en Go Live y aprobó el logo y su contra
 - [ ] Confirmar con RHS la disponibilidad de productos y el alcance real de los servicios de mantenimiento y motobombas para agua potable.
 - [x] Pulir titles, metadescripciones y textos Open Graph/Twitter de V2 para claridad, coherencia y conversión.
 - [x] Ajustar títulos y H1 de piscinas y equipos/accesorios para indicar servicio y cobertura en Colombia.
-- [x] RHS confirmó cifras y referencias técnicas; el bloque de clientes ya incluye los seis logos recibidos.
+- [x] RHS confirmó cifras y referencias técnicas; el bloque de clientes incluye los siete logos recibidos.
 - [x] Ampliar las preguntas frecuentes con cobertura nacional, datos útiles para cotizar y mantenimiento de sistemas existentes; sincronizar el contenido visible con FAQ estructurado.
 
 **Criterio de cierre:** contenido vigente, coherente entre páginas y aprobado por el equipo.
